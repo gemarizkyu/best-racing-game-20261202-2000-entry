@@ -1,8 +1,8 @@
 # Sunset Grand Prix
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best%20racing%20game-orange)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![Play in browser](https://img.shields.io/badge/play-desktop%20browser-brightgreen)](https://github.com/gemarizkyu/best-racing-game-20261202-2000-entry)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/gemarizkyu/best-racing-game-20261202-2000-entry/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/gemarizkyu/best-racing-game-20261202-2000-entry/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A complete top-down circuit racing game that runs in a desktop browser from
 static files — no network, no build step. An entry for the
@@ -57,3 +57,5 @@ Requires Node.js 22.18 or later. The game is plain static files under `game/`
 ## License
 
 MIT — see [LICENSE](LICENSE). SPDX: `MIT`.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
