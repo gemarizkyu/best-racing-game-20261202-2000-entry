@@ -1,0 +1,1 @@
+{"description":"Sunset Grand Prix — a top-down circuit racing game for the make.fun best racing game bounty","license":"MIT","name":"sunset-grand-prix","private":true,"scripts":{"handin":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
